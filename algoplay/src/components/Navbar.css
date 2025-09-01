@@ -1,0 +1,8 @@
+/* Extra custom styles beyond Tailwind */
+.navbar-link {
+  transition: color 0.3s ease-in-out;
+}
+
+.navbar-link:hover {
+  color: #d1d5db; /* Tailwind gray-300 */
+}

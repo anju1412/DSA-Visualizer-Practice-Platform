@@ -1,0 +1,155 @@
+.visualizer-container {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #f5f7fa, #e4ebf5);
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.button-group {
+  margin-bottom: 20px;
+}
+
+button {
+  background-color: #007bff;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 6px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);   /* small lift effect */
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+.bars {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px;
+  height: 250px;
+  margin-top: 20px;
+}
+
+.bar {
+  flex: 1;
+  max-width: 20px;       
+  border-radius: 4px 4px 0 0;
+  background: #3b82f6;
+  transition: height 0.2s ease, background-color 0.2s ease;
+}  
+
+.bar.active {
+  background: #f59e0b;
+}
+
+.bar.found {
+  background: #10b981;
+}
+
+.bar.sorted {
+  background: #22c55e;
+}
+
+.bar-label {
+  color: white;
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+
+.legend {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 8px 12px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+
+.speed-control {
+  margin: 15px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.controls {
+  display: inline-block;  /* keep slider + labels together */
+  width:  200px;
+}
+
+.speed-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 200px;
+  height: 6px;
+  border-radius: 4px;
+  background: #ddd;
+  outline: none;
+}
+
+.speed-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #007bff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.speed-slider::-webkit-slider-thumb:hover {
+  background: #0056b3;
+}
+
+
+.slider-labels {
+  display: flex;
+  justify-content: space-between;
+  width: 200px;     /* same as slider */
+  font-size: 14px;
+  margin-top: 7px;
+  margin-bottom:40px;
+  color: #555;
+}
